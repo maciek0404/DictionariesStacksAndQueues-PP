@@ -1,0 +1,67 @@
+{
+  "table": "C",
+  "currency": "euro",
+  "code": "EUR",
+  "rates": [
+    {
+      "no": "235/C/NBP/2025",
+      "effectiveDate": "2025-12-04",
+      "bid": 4.187,
+      "ask": 4.2716
+    },
+    {
+      "no": "236/C/NBP/2025",
+      "effectiveDate": "2025-12-05",
+      "bid": 4.1875,
+      "ask": 4.2721
+    },
+    {
+      "no": "237/C/NBP/2025",
+      "effectiveDate": "2025-12-08",
+      "bid": 4.1893,
+      "ask": 4.2739
+    },
+    {
+      "no": "238/C/NBP/2025",
+      "effectiveDate": "2025-12-09",
+      "bid": 4.189,
+      "ask": 4.2736
+    },
+    {
+      "no": "239/C/NBP/2025",
+      "effectiveDate": "2025-12-10",
+      "bid": 4.1893,
+      "ask": 4.2739
+    },
+    {
+      "no": "240/C/NBP/2025",
+      "effectiveDate": "2025-12-11",
+      "bid": 4.1823,
+      "ask": 4.2667
+    },
+    {
+      "no": "241/C/NBP/2025",
+      "effectiveDate": "2025-12-12",
+      "bid": 4.1833,
+      "ask": 4.2679
+    },
+    {
+      "no": "242/C/NBP/2025",
+      "effectiveDate": "2025-12-15",
+      "bid": 4.1809,
+      "ask": 4.2653
+    },
+    {
+      "no": "243/C/NBP/2025",
+      "effectiveDate": "2025-12-16",
+      "bid": 4.18,
+      "ask": 4.2644
+    },
+    {
+      "no": "244/C/NBP/2025",
+      "effectiveDate": "2025-12-17",
+      "bid": 4.176,
+      "ask": 4.2604
+    }
+  ]
+}
